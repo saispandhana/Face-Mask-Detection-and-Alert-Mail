@@ -1,0 +1,14 @@
+tensorflow
+keras
+opencv-contrib-python
+imutils
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+streamlit
+requests
+seaborn
+joblib
+h5py
