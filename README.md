@@ -8,7 +8,7 @@ A computer-vision project that detects whether a person is wearing a face mask i
 
 ## Maintainer
 
-**Sai Spandhana Billupati**  
+Sai Spandhana Billupati 
 GitHub: [@saispandhana](https://github.com/saispandhana)
 
 ## Features
